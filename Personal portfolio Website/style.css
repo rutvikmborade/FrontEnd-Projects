@@ -1,5 +1,3 @@
-
-
 * {
   margin: 0;
   padding: 0;
@@ -9,9 +7,8 @@
 body {
   font-family: "Inter", Arial, Helvetica, sans-serif;
   color: #191b23;
-  
 }
-header{
+header {
   position: fixed;
   top: 0;
   left: 0;
@@ -362,7 +359,6 @@ header{
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 30px;
   margin-top: 40px;
-  
 }
 
 .App {
@@ -476,8 +472,6 @@ header{
   gap: 48px;
 }
 
-
-
 .contact-details {
   width: 100%;
   display: flex;
@@ -527,58 +521,58 @@ header{
   color: #191b23;
 }
 
-.contact-form{
+.contact-form {
   width: 100%;
   background: white;
-  border: 1.5px solid #C3C6D7;
-  box-shadow: 0px 1.5px 3px 0px #0000000D;
-border-radius: 18px;
-border-width: 1.5px;
+  border: 1.5px solid #c3c6d7;
+  box-shadow: 0px 1.5px 3px 0px #0000000d;
+  border-radius: 18px;
+  border-width: 1.5px;
 
-opacity: 1;
-padding: 48px;
-
-
+  opacity: 1;
+  padding: 48px;
 }
 .contact-form form {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
-.contact-form label{
+/* label part present in form section  */
+
+.contact-form label {
   font-family: Inter;
-font-weight: 500;
-font-style: Medium;
-font-size: 21px;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 21px;
 
-line-height: 21px;
-letter-spacing: 0.21px;
-vertical-align: middle;
-background-color: #f8f8fc;
-
+  line-height: 21px;
+  letter-spacing: 0.21px;
+  vertical-align: middle;
+  background-color: #f8f8fc;
 }
-.contact-form input{
+/* input part present in form section  */
+.contact-form input {
   width: 100%;
-height: 74px;
-border-radius: 18px;
-border-width: 1.5px;
-opacity: 1;
-padding-top: 21px;
-padding-right: 36px;
-padding-bottom: 21px;
-padding-left: 36px;
-border: 1.5px solid #C3C6D7;
-font-family: Inter;
-font-weight: 400;
-background-color: #f8f8fc;
-font-style: Regular;
-font-size: 24px;
-line-height: 100%;
-letter-spacing: 0px;
-vertical-align: middle;
-color: #6B7280;
-
+  height: 74px;
+  border-radius: 18px;
+  border-width: 1.5px;
+  opacity: 1;
+  padding-top: 21px;
+  padding-right: 36px;
+  padding-bottom: 21px;
+  padding-left: 36px;
+  border: 1.5px solid #c3c6d7;
+  font-family: Inter;
+  font-weight: 400;
+  background-color: #f8f8fc;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #6b7280;
 }
+/* textarea present in form  */
 .contact-form textarea {
   width: 100%;
   height: 120px;
@@ -591,93 +585,91 @@ color: #6B7280;
   resize: none;
   margin-bottom: 10px;
 }
-.contact-form button{
+/* button present in form for send message */
+
+.contact-form button {
   width: 100%;
-height: 93px;
-border-radius: 18px;
-opacity: 1;
-padding-top: 36px;
-padding-bottom: 36px;
-background: #004AC6;
-font-family: Inter;
-font-weight: 500;
-font-style: Medium;
-font-size: 21px;
-line-height: 21px;
-letter-spacing: 0.21px;
-text-align: center;
-vertical-align: middle;
-color: #FFFFFF;
+  height: 93px;
+  border-radius: 18px;
+  opacity: 1;
+  padding-top: 36px;
+  padding-bottom: 36px;
+  background: #004ac6;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 21px;
+  line-height: 21px;
+  letter-spacing: 0.21px;
+  text-align: center;
+  vertical-align: middle;
+  color: #ffffff;
 }
-.contact-form button:hover{
+/* button present in form for send message hover */
+.contact-form button:hover {
   background: #0e4f99;
 }
-.footer-div{
-width: 100%;
-height: 186.03500366210938;
-padding-right: 120px;
-padding-left: 120px;
-opacity: 1;
-border-top-width: 1.5px;
-background: #F3F3FE;
-border-top: 1.5px solid #C3C6D7;
-
-
+.footer-div {
+  width: 100%;
+  height: 186.03500366210938;
+  padding-right: 120px;
+  padding-left: 120px;
+  opacity: 1;
+  border-top-width: 1.5px;
+  background: #f3f3fe;
+  border-top: 1.5px solid #c3c6d7;
 }
-.footer-div-2{
+.footer-div-2 {
   display: flex;
-max-width: 1680px;
-justify-content: space-between;
-align-items: center;
-padding-top: 48px;
-padding-bottom: 48px;
-opacity: 1;
-
-
+  max-width: 1680px;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 48px;
+  padding-bottom: 48px;
+  opacity: 1;
 }
-.footer-div-left h1{
+/* content present in div styling */
+.footer-div-left h1 {
   font-family: Inter;
-font-weight: 700;
-font-style: Bold;
-font-size: 36px;
-leading-trim: NONE;
-line-height: 46.8px;
-letter-spacing: 0px;
-vertical-align: middle;
-color: #004AC6;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
 
-
+  line-height: 46.8px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #004ac6;
 }
 
-.footer-div-left p{
+.footer-div-left p {
   font-family: Inter;
-font-weight: 400;
-font-style: Regular;
-font-size: 24px;
-line-height: 36px;
-letter-spacing: 0px;
-vertical-align: middle;
-color: #434655;
-;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #434655;
 }
-.footer-div-left{
+.footer-div-left {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
-.footer-div-right span{
+/* left div in footer  */
+.footer-div-right span {
   font-family: Inter;
-font-weight: 500;
-font-style: Medium;
-font-size: 21px;
-leading-trim: NONE;
-line-height: 21px;
-letter-spacing: 0.21px;
-vertical-align: middle;
-color: #434655;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 21px;
 
+  line-height: 21px;
+  letter-spacing: 0.21px;
+  vertical-align: middle;
+  color: #434655;
 }
-.footer-div-right{
+/* right div footer  */
+.footer-div-right {
   display: flex;
   justify-content: space-between;
   align-items: center;
